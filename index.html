@@ -1,0 +1,47 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SeatShift - Bus Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>BLUEBUS</h1>
+        <p>Travel your way, seat by seat.</p>
+    </header>
+
+    <div class="search-box">
+        <h2>Search Your Journey</h2>
+
+        <label>From:</label>
+        <select id="from">
+            <option value="Patna">Patna</option>
+            <option value="Varanasi">Varanasi</option>
+            <option value="Prayagraj">Prayagraj</option>
+        </select>
+
+        <label>To:</label>
+        <select id="to">
+            <option value="Delhi">Delhi</option>
+            <option value="Prayagraj">Prayagraj</option>
+            <option value="Varanasi">Varanasi</option>
+        </select>
+
+        <button onclick="findCombinations()">Search Buses</button>
+    </div>
+
+    <div class="results">
+        <h2>Available Seat Combinations</h2>
+        <div id="result">
+            <p>Search a journey to see available combinations.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

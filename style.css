@@ -1,0 +1,80 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+}
+
+header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 35px;
+}
+
+.search-box {
+    background-color: white;
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #ccc;
+}
+
+.search-box label {
+    display: block;
+    margin-top: 15px;
+}
+
+.search-box select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: #910a0a;
+    color: rgb(38, 20, 177);
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.search-box button {
+    width: 100%;
+}
+
+button:hover {
+    background-color: #000000;
+}
+
+.results {
+    width: 80%;
+    margin: auto;
+}
+
+.combination-card {
+    background-color: rgb(16, 12, 218);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.combination-card h3 {
+    color: #fcfdff;
+}
+
+.combination-card p {
+    padding: 8px;
+    background-color: #f2f5f9;
+    border-radius: 5px;
+}
