@@ -3,11 +3,11 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #f2f5f9;
+    background-color: #0048a6;
 }
 
 header {
-    background-color: #172554;
+    background-color: #064fdf;
     color: white;
     text-align: center;
     padding: 25px;
@@ -19,7 +19,7 @@ header h1 {
 }
 
 .search-box {
-    background-color: white;
+    background-color: rgb(97, 210, 163);
     width: 350px;
     margin: 30px auto;
     padding: 25px;
@@ -39,7 +39,7 @@ header h1 {
 }
 
 button {
-    background-color: #910a0a;
+    background-color: #eceaea;
     color: rgb(38, 20, 177);
     border: none;
     padding: 12px;
